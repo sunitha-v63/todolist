@@ -1,0 +1,104 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #2A7B9B;
+  background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 100%, rgba(237, 221, 83, 1) 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.todo-container {
+  background: rgba(255, 255, 255, 0.18);
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  width: 350px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color:#2A7B9B;
+}
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap; /* allows input and button to wrap on small screens */
+}
+
+.todo-input input {
+  flex: 1 1 auto;  /* grow and shrink as needed */
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+  outline: none;
+  font-size: 16px;
+  min-width: 0; /* prevents overflow on small screens */
+}
+
+.todo-input input:focus {
+  border: none;
+  box-shadow: 0 0 5px #22c55e;
+}
+
+#addBtn {
+  padding: 10px 20px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+#addBtn:hover {
+  background: #16a34a;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  background: #81dbd4;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+li span.completed {
+  text-decoration: line-through;
+  color: gray;
+  cursor: pointer;
+}
+.delete-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.delete-btn:hover {
+  background: #b91c1c;
+}
+@media (max-width: 400px) {
+  .todo-input {
+    flex-direction: column;
+  }
+  
+  #addBtn {
+    width: 100%;
+  }
+}
